@@ -1,0 +1,12 @@
+climate_site/
+│
+├── app.py
+├── static/
+│   └── style.css
+├── templates/
+│   ├── base.html
+│   ├── index.html
+│   ├── causes.html
+│   ├── effects.html
+│   └── stats.html
+└── requirements.txt
